@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Edit Issued Books</title>
+  <link rel="stylesheet" href="./output.css">
+  <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="color-scheme" content="dark">
+  <style>
+    body {
+      background: linear-gradient(120deg, #151b29 0%, #232946 100%);
+    }
+    .glass {
+      background: rgba(36, 41, 60, 0.97);
+      backdrop-filter: blur(6px);
+    }
+    .auth-input {
+      @apply bg-slate-800 border border-blue-700 rounded-lg px-3 py-2 text-blue-100 placeholder-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-500 transition w-full;
+    }
+    .admin-header {
+      font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+      letter-spacing: 0.07em;
+      text-shadow: 0 4px 30px #0008, 0 1.5px 0 #1e293b88;
+    }
+    .field-label {
+      font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+      letter-spacing: 0.01em;
+    }
+    .update-status {
+      min-height: 1.5em;
+    }
+    ::-webkit-scrollbar {
+      width: 10px;
+      background: #22243d;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #3b4b73;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col text-blue-100 selection:bg-blue-700 selection:text-white">
+  <!-- Navbar -->
+  <nav class="bg-[#191e32]/80 glass py-4 px-8 flex justify-between items-center shadow-lg border-b border-blue-900">
+    <span class="text-2xl md:text-3xl font-extrabold text-blue-300 flex items-center gap-2 admin-header">
+      <span class="text-3xl">📚</span>
+      LMS Admin
+    </span>
+    <a href="index.html" class="inline-block bg-blue-700 hover:bg-blue-500 text-white font-semibold rounded-lg px-5 py-2 transition shadow-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+      ← Back to Dashboard
+    </a>
+  </nav>
+  <!-- Main Content -->
+  <main class="flex-1 w-full max-w-6xl mx-auto py-10 px-2 sm:px-4 flex flex-col items-center">
+    <h1 class="text-4xl md:text-5xl font-black mb-12 text-blue-300 text-center tracking-tight drop-shadow-lg admin-header">
+      Edit / Delete Issued Books
+    </h1>
+    <div id="issued-books-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 w-full"></div>
+  </main>
+  <!-- Sticky Footer -->
+  <footer class="w-full text-center py-4 text-sm text-blue-400/70 bg-[#1a2236] glass mt-auto">
+    &copy; <span id="year"></span> Library Management System Admin | Powered by <span class="font-bold text-blue-300">kkaushik14</span>
+  </footer>
+
+
+  <script src="adminEdit.js"></script>
+</body>
+</html>
